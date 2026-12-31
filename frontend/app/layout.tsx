@@ -34,9 +34,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </Link>  
         </nav>
         <div className="flex flex-1 min-h-0">
-          <div className="sideBar grid grid-cols-8 w-70 border-black-300 border p-1">
-            <div className="col-span-1 text-center bg-amber-100 font-bold">q</div>
-            <div className="col-span-7 text-center bg-amber-100 font-bold">Folder Name</div>
+          <div className="sideBar grid grid-cols-10 w-60 border-black-300 border p-1">
+            <div className="col-span-2 text-center font-bold border-2">q</div>
+            <div className="col-span-8 text-center  font-bold">Folder Name</div>
           </div>
           <div className="flex-1 min-w-0 border-4">{children}</div>
         </div>
