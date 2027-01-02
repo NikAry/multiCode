@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Link from "next/link";
+import NavBar from "./components/NavBar";
+import SideBar from "./components/SideBar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,20 +26,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="h-full flex flex-col overflow-hidden">
-        <nav className="flex justify-evenly">
-          <Link href="/" className="">
-            Home
-          </Link>
-          <Link href="/health" className="">
-            health check
-          </Link>  
-        </nav>
+        <NavBar />
         <div className="flex flex-1 min-h-0">
-          <div className="sideBar grid grid-cols-10 w-60 border-black-300 border p-1">
-            <div className="col-span-2 text-center font-bold border-2">q</div>
-            <div className="col-span-8 text-center  font-bold">Folder Name</div>
-          </div>
-          <div className="flex-1 min-w-0 border-4">{children}</div>
+          <SideBar />
+          <div className="flex-1 min-w-0">{children}</div>
         </div>
       </body>
     </html>
